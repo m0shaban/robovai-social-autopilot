@@ -2888,8 +2888,27 @@
           "ig_media_id": "18047016314837414"
         }
       }
+    },
+    {
+      "id": 137,
+      "timestamp": "2026-12-03 12:07:53",
+      "asset_filename": "RoboVAI_terminal_in_busy_restaurant_202609040232.mp4",
+      "asset_type": "video",
+      "pillar_id": "speed_and_sales",
+      "pillar_title": "سرعة خدمة الزبائن وإنهاء الفاتورة في ثانيتين بدون طوابير",
+      "results": {
+        "facebook": {
+          "success": true,
+          "post_id": "2351906512240591"
+        },
+        "telegram": {
+          "success": false,
+          "error": "Bad Request: can't parse entities: Unsupported start tag \"h4\" at byte offset 839"
+        },
+        "instagram": null
+      }
     }
   ],
-  "last_run": "2026-12-02 07:22:02",
-  "total_published": 136
+  "last_run": "2026-12-03 12:07:53",
+  "total_published": 137
 }
