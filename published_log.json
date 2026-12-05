@@ -2951,8 +2951,30 @@
           "ig_media_id": "18116164367240924"
         }
       }
+    },
+    {
+      "id": 140,
+      "timestamp": "2026-12-05 18:30:19",
+      "asset_filename": "POS_terminal_in_pharmacy_202609040232.jpeg",
+      "asset_type": "image",
+      "pillar_id": "smart_inventory",
+      "pillar_title": "جرد المخازن الذكي وتطبيق الموبايل WMS بدون أجهزة غالية",
+      "results": {
+        "facebook": {
+          "success": true,
+          "post_id": "122134145937455993"
+        },
+        "telegram": {
+          "success": true,
+          "message_id": 142
+        },
+        "instagram": {
+          "success": true,
+          "ig_media_id": "18114597821231030"
+        }
+      }
     }
   ],
-  "last_run": "2026-12-04 18:30:46",
-  "total_published": 139
+  "last_run": "2026-12-05 18:30:19",
+  "total_published": 140
 }
