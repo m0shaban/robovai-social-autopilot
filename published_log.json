@@ -3036,8 +3036,30 @@
           "ig_media_id": "17889497766652456"
         }
       }
+    },
+    {
+      "id": 144,
+      "timestamp": "2026-12-10 00:25:55",
+      "asset_filename": "02-login.png_202609040232.jpeg",
+      "asset_type": "image",
+      "pillar_id": "pain_killer",
+      "pillar_title": "حماية الخزينة ومكافحة سرقة الكاشير وعجز الدرج",
+      "results": {
+        "facebook": {
+          "success": true,
+          "post_id": "122135004087455993"
+        },
+        "telegram": {
+          "success": true,
+          "message_id": 146
+        },
+        "instagram": {
+          "success": true,
+          "ig_media_id": "18141801655633832"
+        }
+      }
     }
   ],
-  "last_run": "2026-12-08 21:37:50",
-  "total_published": 143
+  "last_run": "2026-12-10 00:25:55",
+  "total_published": 144
 }
