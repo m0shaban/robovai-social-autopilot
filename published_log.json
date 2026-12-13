@@ -3099,8 +3099,30 @@
           "ig_media_id": "17983139694151819"
         }
       }
+    },
+    {
+      "id": 147,
+      "timestamp": "2026-12-13 01:39:20",
+      "asset_filename": "RoboVAI_PRO_inventory_management…_202609040232_2.jpeg",
+      "asset_type": "image",
+      "pillar_id": "smart_inventory",
+      "pillar_title": "جرد المخازن الذكي وتطبيق الموبايل WMS بدون أجهزة غالية",
+      "results": {
+        "facebook": {
+          "success": true,
+          "post_id": "122135676711455993"
+        },
+        "telegram": {
+          "success": true,
+          "message_id": 149
+        },
+        "instagram": {
+          "success": true,
+          "ig_media_id": "18126051037974408"
+        }
+      }
     }
   ],
-  "last_run": "2026-12-12 02:57:31",
-  "total_published": 146
+  "last_run": "2026-12-13 01:39:20",
+  "total_published": 147
 }
