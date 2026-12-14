@@ -3121,8 +3121,30 @@
           "ig_media_id": "18126051037974408"
         }
       }
+    },
+    {
+      "id": 148,
+      "timestamp": "2026-12-14 01:26:54",
+      "asset_filename": "POS_terminal_with_printer_and_202609040232.jpeg",
+      "asset_type": "image",
+      "pillar_id": "smart_inventory",
+      "pillar_title": "جرد المخازن الذكي وتطبيق الموبايل WMS بدون أجهزة غالية",
+      "results": {
+        "facebook": {
+          "success": true,
+          "post_id": "122135922969455993"
+        },
+        "telegram": {
+          "success": true,
+          "message_id": 150
+        },
+        "instagram": {
+          "success": true,
+          "ig_media_id": "18203974741389850"
+        }
+      }
     }
   ],
-  "last_run": "2026-12-13 01:39:20",
-  "total_published": 147
+  "last_run": "2026-12-14 01:26:54",
+  "total_published": 148
 }
