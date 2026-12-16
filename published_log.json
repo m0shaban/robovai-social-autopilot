@@ -3162,8 +3162,30 @@
         },
         "instagram": null
       }
+    },
+    {
+      "id": 150,
+      "timestamp": "2026-12-16 04:35:22",
+      "asset_filename": "07-returns.png_202609040232.jpeg",
+      "asset_type": "image",
+      "pillar_id": "speed_and_sales",
+      "pillar_title": "سرعة خدمة الزبائن وإنهاء الفاتورة في ثانيتين بدون طوابير",
+      "results": {
+        "facebook": {
+          "success": true,
+          "post_id": "122136430875455993"
+        },
+        "telegram": {
+          "success": true,
+          "message_id": 152
+        },
+        "instagram": {
+          "success": true,
+          "ig_media_id": "18023915213951175"
+        }
+      }
     }
   ],
-  "last_run": "2026-12-15 07:09:50",
-  "total_published": 149
+  "last_run": "2026-12-16 04:35:22",
+  "total_published": 150
 }
